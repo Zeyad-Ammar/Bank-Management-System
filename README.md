@@ -4,7 +4,7 @@ A console-based Bank Management System developed in C++ that allows administrato
 
 This project was built while learning C++ fundamentals, file handling, structs, vectors, and basic system design.
 The system simulates a simple banking environment where data is stored in text files, and users interact with the system through a menu-driven console interface.
-------------------------------------------------------------------------------------------------------------------------------------
+_____________________________________________________________________________________________________________________________
 (IMPORTANT SECTION):
 Test Login Credentials
 
@@ -22,7 +22,7 @@ Transactions
 User management
 
 After logging in, you can explore all the system menus and test the available functionalities.
-------------------------------------------------------------------------------------------------------------------------------------
+_____________________________________________________________________________________________________________________________
 
  Features
  
